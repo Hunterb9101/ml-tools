@@ -6,6 +6,7 @@ def test_transformers_exports():
         "BasePruner",
         "BaseTransformer",
         "Blender",
+        "DigitEncoder",
         "Discretizer",
         "Expanding",
         "FeatureSelectionPipeline",

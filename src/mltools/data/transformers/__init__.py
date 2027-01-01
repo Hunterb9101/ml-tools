@@ -5,6 +5,7 @@ Transformers follow the scikit-learn fit/transform paradigm.
 
 from mltools.data.transformers.base import BaseTransformer
 from mltools.data.transformers.blend import Blender
+from mltools.data.transformers.digit import DigitEncoder
 from mltools.data.transformers.discretizer import Discretizer
 from mltools.data.transformers.encoder import TargetEncoder, UnivariateEncoder
 from mltools.data.transformers.interaction import Interaction
@@ -19,6 +20,7 @@ __all__ = [
     "BasePruner",
     "BaseTransformer",
     "Blender",
+    "DigitEncoder",
     "Discretizer",
     "Expanding",
     "FeatureSelectionPipeline",
